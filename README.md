@@ -26,15 +26,6 @@ This project presents an interactive Excel dashboard built to analyze sales perf
 - Analyzed seasonal sales trends
 - Compared region-wise performance
 
-## ▶ How to Use
-1. Open the dataset in Excel.
-2. Create PivotTables for:
-   - Category vs Sales
-   - Date vs Sales
-   - Region vs Sales
-3. Insert charts from each PivotTable.
-4. Add slicers to make the dashboard interactive.
-
 ## 📈 Outcome
 - Enabled quick decision-making using visual analytics
 - Converted raw sales data into a business-friendly dashboard
